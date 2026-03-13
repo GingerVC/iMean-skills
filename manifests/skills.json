@@ -1,0 +1,1639 @@
+{
+  "generated_at": "2026-03-13T03:58:40.688920+00:00",
+  "summary": {
+    "entry_count": 161,
+    "unique_folder_count": 158,
+    "bucket_counts": {
+      "custom": 9,
+      "agents": 107,
+      "claude": 45
+    },
+    "warning_count": 0
+  },
+  "duplicate_folders": {
+    "python-patterns": [
+      "agents/python-patterns",
+      "claude/python-patterns"
+    ],
+    "security-scan": [
+      "agents/security-scan",
+      "claude/security-scan"
+    ],
+    "tdd-workflow": [
+      "agents/tdd-workflow",
+      "claude/tdd-workflow"
+    ]
+  },
+  "entries": [
+    {
+      "bucket": "custom",
+      "folder": "agent-evaluation",
+      "skill_name": "agent-evaluation",
+      "description": "Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% on real-world benchmarks Use when: agent testing, agent evaluation, benchmark agents, agent reliability, test agent.",
+      "relative_path": "skills/custom/agent-evaluation",
+      "line_count": 65,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "api-documenter",
+      "skill_name": "api-documenter",
+      "description": "Master API documentation with OpenAPI 3.1, AI-powered tools, and",
+      "relative_path": "skills/custom/api-documenter",
+      "line_count": 185,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "create-pr",
+      "skill_name": "create-pr",
+      "description": "Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes for review. Follows Sentry's code review guidelines.",
+      "relative_path": "skills/custom/create-pr",
+      "line_count": 193,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "docs-architect",
+      "skill_name": "docs-architect",
+      "description": "Creates comprehensive technical documentation from existing",
+      "relative_path": "skills/custom/docs-architect",
+      "line_count": 99,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "frontend-developer",
+      "skill_name": "frontend-developer",
+      "description": "Build React components, implement responsive layouts, and handle",
+      "relative_path": "skills/custom/frontend-developer",
+      "line_count": 172,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "json-to-llm-context",
+      "skill_name": "json-to-llm-context",
+      "description": "Turn JSON or PostgreSQL jsonb payloads into compact readable context for LLMs. Use when a user wants to compress JSON, reduce token usage, summarize API responses, or convert structured data into model-friendly text without dumping raw paths.",
+      "relative_path": "skills/custom/json-to-llm-context",
+      "line_count": 149,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "requesting-code-review",
+      "skill_name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "relative_path": "skills/custom/requesting-code-review",
+      "line_count": 106,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "safe-command-guard",
+      "skill_name": "safe-command-guard",
+      "description": "Enforce safety constraints on system commands before execution. Use this skill whenever the agent needs to run shell commands, terminal operations, or system-level actions. It classifies commands into BLOCKED, CONFIRM, or ALLOWED and prevents dangerous operations from executing.",
+      "relative_path": "skills/custom/safe-command-guard",
+      "line_count": 189,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "custom",
+      "folder": "skill-seekers",
+      "skill_name": "skill-seekers",
+      "description": "-Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes.",
+      "relative_path": "skills/custom/skill-seekers",
+      "line_count": 23,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "ai-engineer",
+      "skill_name": "ai-engineer",
+      "description": "Build production-ready LLM applications, advanced RAG systems, and",
+      "relative_path": "skills/agents/ai-engineer",
+      "line_count": 172,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "api-design-principles",
+      "skill_name": "api-design-principles",
+      "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
+      "relative_path": "skills/agents/api-design-principles",
+      "line_count": 38,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "api-documentation-generator",
+      "skill_name": "api-documentation-generator",
+      "description": "Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices",
+      "relative_path": "skills/agents/api-documentation-generator",
+      "line_count": 485,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "api-patterns",
+      "skill_name": "api-patterns",
+      "description": "API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination.",
+      "relative_path": "skills/agents/api-patterns",
+      "line_count": 82,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "api-security-best-practices",
+      "skill_name": "api-security-best-practices",
+      "description": "Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities",
+      "relative_path": "skills/agents/api-security-best-practices",
+      "line_count": 908,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "api-testing-observability-api-mock",
+      "skill_name": "api-testing-observability-api-mock",
+      "description": "You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design mocks that simulate real API behavior and enable parallel development.",
+      "relative_path": "skills/agents/api-testing-observability-api-mock",
+      "line_count": 47,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "architecture-patterns",
+      "skill_name": "architecture-patterns",
+      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when architecting complex backend systems or refactoring existing applications for better maintainability.",
+      "relative_path": "skills/agents/architecture-patterns",
+      "line_count": 38,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "backend-dev-guidelines",
+      "skill_name": "backend-dev-guidelines",
+      "description": "Opinionated backend development standards for Node.js + Express + TypeScript microservices. Covers layered architecture, BaseController pattern, dependency injection, Prisma repositories, Zod validation, unifiedConfig, Sentry error tracking, async safety, and testing discipline.",
+      "relative_path": "skills/agents/backend-dev-guidelines",
+      "line_count": 343,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "backend-security-coder",
+      "skill_name": "backend-security-coder",
+      "description": "Expert in secure backend coding practices specializing in input",
+      "relative_path": "skills/agents/backend-security-coder",
+      "line_count": 157,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "changelog-automation",
+      "skill_name": "changelog-automation",
+      "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions.",
+      "relative_path": "skills/agents/changelog-automation",
+      "line_count": 39,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "cicd-automation-workflow-automate",
+      "skill_name": "cicd-automation-workflow-automate",
+      "description": "You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design automation that reduces manual work, improves consistency, and accelerates delivery while maintaining quality and security.",
+      "relative_path": "skills/agents/cicd-automation-workflow-automate",
+      "line_count": 52,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "clean-code",
+      "skill_name": "clean-code",
+      "description": "Applies principles from Robert C. Martin's 'Clean Code'. Use this skill when writing, reviewing, or refactoring code to ensure high quality, readability, and maintainability. Covers naming, functions, comments, error handling, and class design.",
+      "relative_path": "skills/agents/clean-code",
+      "line_count": 95,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "code-refactoring-refactor-clean",
+      "skill_name": "code-refactoring-refactor-clean",
+      "description": "You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.",
+      "relative_path": "skills/agents/code-refactoring-refactor-clean",
+      "line_count": 52,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "code-review-checklist",
+      "skill_name": "code-review-checklist",
+      "description": "Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability",
+      "relative_path": "skills/agents/code-review-checklist",
+      "line_count": 445,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "code-review-excellence",
+      "skill_name": "code-review-excellence",
+      "description": "Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull requests, establishing review standards, or mentoring developers.",
+      "relative_path": "skills/agents/code-review-excellence",
+      "line_count": 41,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "code-reviewer",
+      "skill_name": "code-reviewer",
+      "description": "Elite code review expert specializing in modern AI-powered code",
+      "relative_path": "skills/agents/code-reviewer",
+      "line_count": 179,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "codebase-cleanup-refactor-clean",
+      "skill_name": "codebase-cleanup-refactor-clean",
+      "description": "You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.",
+      "relative_path": "skills/agents/codebase-cleanup-refactor-clean",
+      "line_count": 52,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "coding-standards-analyzer",
+      "skill_name": "coding-standards-analyzer",
+      "description": "Analyzes your codebase to discover and document coding standards, patterns, and conventions. Creates coding-standards.md with file naming, TypeScript",
+      "relative_path": "skills/agents/coding-standards-analyzer",
+      "line_count": 164,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "cpp-pro",
+      "skill_name": "cpp-pro",
+      "description": "Write idiomatic C++ code with modern features, RAII, smart",
+      "relative_path": "skills/agents/cpp-pro",
+      "line_count": 60,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "crewai",
+      "skill_name": "crewai",
+      "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, process types (sequential, hierarchical, parallel), memory systems, and flows for complex workflows. Essential for building collaborative AI agent teams. Use when: crewai, multi-agent team, agent roles, crew of agents, role-based agents.",
+      "relative_path": "skills/agents/crewai",
+      "line_count": 244,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "database-architect",
+      "skill_name": "database-architect",
+      "description": "Expert database architect specializing in data layer design from",
+      "relative_path": "skills/agents/database-architect",
+      "line_count": 269,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "database-design",
+      "skill_name": "database-design",
+      "description": "Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases.",
+      "relative_path": "skills/agents/database-design",
+      "line_count": 53,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "debugger",
+      "skill_name": "debugger",
+      "description": "Debugging specialist for errors, test failures, and unexpected",
+      "relative_path": "skills/agents/debugger",
+      "line_count": 50,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "debugging-strategies",
+      "skill_name": "debugging-strategies",
+      "description": "Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. Use when investigating bugs, performance issues, or unexpected behavior.",
+      "relative_path": "skills/agents/debugging-strategies",
+      "line_count": 35,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "deployment-pipeline-design",
+      "skill_name": "deployment-pipeline-design",
+      "description": "Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use when architecting deployment workflows, setting up continuous delivery, or implementing GitOps practices.",
+      "relative_path": "skills/agents/deployment-pipeline-design",
+      "line_count": 372,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "django-pro",
+      "skill_name": "django-pro",
+      "description": "Master Django 5.x with async views, DRF, Celery, and Django",
+      "relative_path": "skills/agents/django-pro",
+      "line_count": 181,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "docker-expert",
+      "skill_name": "docker-expert",
+      "description": "Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker Compose orchestration, and production deployment patterns. Use PROACTIVELY for Dockerfile optimization, container issues, image size problems, security hardening, networking, and orchestration challenges.",
+      "relative_path": "skills/agents/docker-expert",
+      "line_count": 409,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "documentation-templates",
+      "skill_name": "documentation-templates",
+      "description": "Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation.",
+      "relative_path": "skills/agents/documentation-templates",
+      "line_count": 195,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "e2e-testing-patterns",
+      "skill_name": "e2e-testing-patterns",
+      "description": "Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence, and enable fast deployment. Use when implementing E2E tests, debugging flaky tests, or establishing testing standards.",
+      "relative_path": "skills/agents/e2e-testing-patterns",
+      "line_count": 42,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "error-handling-patterns",
+      "skill_name": "error-handling-patterns",
+      "description": "Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful degradation to build resilient applications. Use when implementing error handling, designing APIs, or improving application reliability.",
+      "relative_path": "skills/agents/error-handling-patterns",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "fastapi-pro",
+      "skill_name": "fastapi-pro",
+      "description": "Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and",
+      "relative_path": "skills/agents/fastapi-pro",
+      "line_count": 193,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "fastapi-templates",
+      "skill_name": "fastapi-templates",
+      "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.",
+      "relative_path": "skills/agents/fastapi-templates",
+      "line_count": 33,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "flutter-expert",
+      "skill_name": "flutter-expert",
+      "description": "Master Flutter development with Dart 3, advanced widgets, and",
+      "relative_path": "skills/agents/flutter-expert",
+      "line_count": 201,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "frontend-design",
+      "skill_name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with intentional aesthetics, high craft, and non-generic visual identity. Use when building or styling web UIs, components, pages, dashboards, or frontend applications.",
+      "relative_path": "skills/agents/frontend-design",
+      "line_count": 273,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "frontend-dev-guidelines",
+      "skill_name": "frontend-dev-guidelines",
+      "description": "Opinionated frontend development standards for modern React + TypeScript applications. Covers Suspense-first data fetching, lazy loading, feature-based architecture, MUI v7 styling, TanStack Router, performance optimization, and strict TypeScript practices.",
+      "relative_path": "skills/agents/frontend-dev-guidelines",
+      "line_count": 360,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "frontend-security-coder",
+      "skill_name": "frontend-security-coder",
+      "description": "Expert in secure frontend coding practices specializing in XSS",
+      "relative_path": "skills/agents/frontend-security-coder",
+      "line_count": 171,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-advanced-workflows",
+      "skill_name": "git-advanced-workflows",
+      "description": "Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.",
+      "relative_path": "skills/agents/git-advanced-workflows",
+      "line_count": 413,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-branch-clean",
+      "skill_name": "git-branch-clean",
+      "description": "Clean up merged branches locally and on remote, keeping only main, dev, and gh-pages.",
+      "relative_path": "skills/agents/git-branch-clean",
+      "line_count": 61,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-commit-message",
+      "skill_name": "git-commit-message",
+      "description": "Stage working tree changes and create a Conventional Commit (no push).",
+      "relative_path": "skills/agents/git-commit-message",
+      "line_count": 16,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-commit-push",
+      "skill_name": "git-commit-push",
+      "description": "Stage, commit, and push the current branch following git governance rules.",
+      "relative_path": "skills/agents/git-commit-push",
+      "line_count": 16,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-pr-workflows-git-workflow",
+      "skill_name": "git-pr-workflows-git-workflow",
+      "description": "Orchestrate a comprehensive git workflow from code review through PR creation, leveraging specialized agents for quality assurance, testing, and deployment readiness. This workflow implements modern g",
+      "relative_path": "skills/agents/git-pr-workflows-git-workflow",
+      "line_count": 141,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "git-pushing",
+      "skill_name": "git-pushing",
+      "description": "Stage, commit, and push git changes with conventional commit messages. Use when user wants to commit and push changes, mentions pushing to remote, or asks to save and push their work. Also activates when user says \"push changes\", \"commit and push\", \"push this\", \"push to github\", or similar git workflow requests.",
+      "relative_path": "skills/agents/git-pushing",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "github-actions-templates",
+      "skill_name": "github-actions-templates",
+      "description": "Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when setting up CI/CD with GitHub Actions, automating development workflows, or creating reusable workflow templates.",
+      "relative_path": "skills/agents/github-actions-templates",
+      "line_count": 346,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "go-concurrency-patterns",
+      "skill_name": "go-concurrency-patterns",
+      "description": "Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applications, implementing worker pools, or debugging race conditions.",
+      "relative_path": "skills/agents/go-concurrency-patterns",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "golang-pro",
+      "skill_name": "golang-pro",
+      "description": "Master Go 1.21+ with modern patterns, advanced concurrency,",
+      "relative_path": "skills/agents/golang-pro",
+      "line_count": 180,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "grafana-dashboards",
+      "skill_name": "grafana-dashboards",
+      "description": "Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when building monitoring dashboards, visualizing metrics, or creating operational observability interfaces.",
+      "relative_path": "skills/agents/grafana-dashboards",
+      "line_count": 382,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "ios-developer",
+      "skill_name": "ios-developer",
+      "description": "Develop native iOS applications with Swift/SwiftUI. Masters iOS 18,",
+      "relative_path": "skills/agents/ios-developer",
+      "line_count": 220,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "java-pro",
+      "skill_name": "java-pro",
+      "description": "Master Java 21+ with modern features like virtual threads, pattern",
+      "relative_path": "skills/agents/java-pro",
+      "line_count": 178,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "javascript-pro",
+      "skill_name": "javascript-pro",
+      "description": "Master modern JavaScript with ES6+, async patterns, and Node.js",
+      "relative_path": "skills/agents/javascript-pro",
+      "line_count": 58,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "javascript-testing-patterns",
+      "skill_name": "javascript-testing-patterns",
+      "description": "Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, and end-to-end testing with mocking, fixtures, and test-driven development. Use when writing JavaScript/TypeScript tests, setting up test infrastructure, or implementing TDD/BDD workflows.",
+      "relative_path": "skills/agents/javascript-testing-patterns",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "kubernetes-architect",
+      "skill_name": "kubernetes-architect",
+      "description": "Expert Kubernetes architect specializing in cloud-native",
+      "relative_path": "skills/agents/kubernetes-architect",
+      "line_count": 171,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "langchain-architecture",
+      "skill_name": "langchain-architecture",
+      "description": "Design LLM applications using the LangChain framework with agents, memory, and tool integration patterns. Use when building LangChain applications, implementing AI agents, or creating complex LLM workflows.",
+      "relative_path": "skills/agents/langchain-architecture",
+      "line_count": 351,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "langgraph",
+      "skill_name": "langgraph",
+      "description": "Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications. Covers graph construction, state management, cycles and branches, persistence with checkpointers, human-in-the-loop patterns, and the ReAct agent pattern. Used in production at LinkedIn, Uber, and 400+ companies. This is LangChain's recommended approach for building agents. Use when: langgraph, langchain agent, stateful agent, agent graph, react agent.",
+      "relative_path": "skills/agents/langgraph",
+      "line_count": 288,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "lint-and-validate",
+      "skill_name": "lint-and-validate",
+      "description": "Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Triggers onKeywords: lint, format, check, validate, types, static analysis.",
+      "relative_path": "skills/agents/lint-and-validate",
+      "line_count": 46,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "llm-app-patterns",
+      "skill_name": "llm-app-patterns",
+      "description": "Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI applications, implementing RAG, building agents, or setting up LLM observability.",
+      "relative_path": "skills/agents/llm-app-patterns",
+      "line_count": 761,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "mcp-builder",
+      "skill_name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "relative_path": "skills/agents/mcp-builder",
+      "line_count": 237,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "mcp-builder-ms",
+      "skill_name": "mcp-builder-ms",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP), Node/TypeScript (MCP SDK), or C#/.NET (Microsoft MCP SDK).",
+      "relative_path": "skills/agents/mcp-builder-ms",
+      "line_count": 304,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "microservices-patterns",
+      "skill_name": "microservices-patterns",
+      "description": "Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use when building distributed systems, decomposing monoliths, or implementing microservices.",
+      "relative_path": "skills/agents/microservices-patterns",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "mobile-developer",
+      "skill_name": "mobile-developer",
+      "description": "Develop React Native, Flutter, or native mobile apps with modern",
+      "relative_path": "skills/agents/mobile-developer",
+      "line_count": 206,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "modern-javascript-patterns",
+      "skill_name": "modern-javascript-patterns",
+      "description": "Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, efficient JavaScript code. Use when refactoring legacy code, implementing modern patterns, or optimizing JavaScript applications.",
+      "relative_path": "skills/agents/modern-javascript-patterns",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "nestjs-expert",
+      "skill_name": "nestjs-expert",
+      "description": "Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, testing with Jest/Supertest, TypeORM/Mongoose integration, and Passport.js authentication. Use PROACTIVELY for any Nest.js application issues including architecture decisions, testing strategies, performance optimization, or debugging complex dependency injection problems. If a specialized expert is a better fit, I will recommend switching and stop.",
+      "relative_path": "skills/agents/nestjs-expert",
+      "line_count": 552,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "nextjs-app-router-patterns",
+      "skill_name": "nextjs-app-router-patterns",
+      "description": "Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when building Next.js applications, implementing SSR/SSG, or optimizing React Server Components.",
+      "relative_path": "skills/agents/nextjs-app-router-patterns",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "nextjs-best-practices",
+      "skill_name": "nextjs-best-practices",
+      "description": "Next.js App Router principles. Server Components, data fetching, routing patterns.",
+      "relative_path": "skills/agents/nextjs-best-practices",
+      "line_count": 204,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "nodejs-backend-patterns",
+      "skill_name": "nodejs-backend-patterns",
+      "description": "Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.",
+      "relative_path": "skills/agents/nodejs-backend-patterns",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "nosql-expert",
+      "skill_name": "nosql-expert",
+      "description": "Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scale systems.",
+      "relative_path": "skills/agents/nosql-expert",
+      "line_count": 112,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "observability-engineer",
+      "skill_name": "observability-engineer",
+      "description": "Build production-ready monitoring, logging, and tracing systems.",
+      "relative_path": "skills/agents/observability-engineer",
+      "line_count": 238,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "observability-monitoring-monitor-setup",
+      "skill_name": "observability-monitoring-monitor-setup",
+      "description": "You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up metrics collection, distributed tracing, log aggregation, and create insightful da",
+      "relative_path": "skills/agents/observability-monitoring-monitor-setup",
+      "line_count": 49,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "plan-writing",
+      "skill_name": "plan-writing",
+      "description": "Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work.",
+      "relative_path": "skills/agents/plan-writing",
+      "line_count": 153,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "planning-with-files",
+      "skill_name": "planning-with-files",
+      "description": "Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use when starting complex multi-step tasks, research projects, or any task requiring >5 tool calls.",
+      "relative_path": "skills/agents/planning-with-files",
+      "line_count": 212,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "postgresql",
+      "skill_name": "postgresql",
+      "description": "Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features",
+      "relative_path": "skills/agents/postgresql",
+      "line_count": 231,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "pr-creator",
+      "skill_name": "pr-creator",
+      "description": "Create a pull request from the current branch.",
+      "relative_path": "skills/agents/pr-creator",
+      "line_count": 27,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "pr-review-expert",
+      "skill_name": "pr-review-expert",
+      "description": "Run the local review gate before pushing.",
+      "relative_path": "skills/agents/pr-review-expert",
+      "line_count": 35,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "prisma-expert",
+      "skill_name": "prisma-expert",
+      "description": "Prisma ORM expert for schema design, migrations, query optimization, relations modeling, and database operations. Use PROACTIVELY for Prisma schema issues, migration problems, query performance, relation design, or database connection issues.",
+      "relative_path": "skills/agents/prisma-expert",
+      "line_count": 356,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "prometheus-configuration",
+      "skill_name": "prometheus-configuration",
+      "description": "Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use when implementing metrics collection, setting up monitoring infrastructure, or configuring alerting systems.",
+      "relative_path": "skills/agents/prometheus-configuration",
+      "line_count": 405,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "prompt-engineer",
+      "skill_name": "prompt-engineer",
+      "description": "Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW)",
+      "relative_path": "skills/agents/prompt-engineer",
+      "line_count": 253,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "prompt-engineering",
+      "skill_name": "prompt-engineering",
+      "description": "Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior.",
+      "relative_path": "skills/agents/prompt-engineering",
+      "line_count": 172,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "prompt-engineering-patterns",
+      "skill_name": "prompt-engineering-patterns",
+      "description": "Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in production. Use when optimizing prompts, improving LLM outputs, or designing production prompt templates.",
+      "relative_path": "skills/agents/prompt-engineering-patterns",
+      "line_count": 214,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "python-patterns",
+      "skill_name": "python-patterns",
+      "description": "Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying.",
+      "relative_path": "skills/agents/python-patterns",
+      "line_count": 442,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "python-pro",
+      "skill_name": "python-pro",
+      "description": "Master Python 3.12+ with modern features, async programming,",
+      "relative_path": "skills/agents/python-pro",
+      "line_count": 159,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "python-testing-patterns",
+      "skill_name": "python-testing-patterns",
+      "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+      "relative_path": "skills/agents/python-testing-patterns",
+      "line_count": 38,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "rag-engineer",
+      "skill_name": "rag-engineer",
+      "description": "Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM applications. Use when: building RAG, vector search, embeddings, semantic search, document retrieval.",
+      "relative_path": "skills/agents/rag-engineer",
+      "line_count": 91,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "rag-implementation",
+      "skill_name": "rag-implementation",
+      "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases.",
+      "relative_path": "skills/agents/rag-implementation",
+      "line_count": 422,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "react-native-architecture",
+      "skill_name": "react-native-architecture",
+      "description": "Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integrations, or architecting React Native projects.",
+      "relative_path": "skills/agents/react-native-architecture",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "react-patterns",
+      "skill_name": "react-patterns",
+      "description": "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.",
+      "relative_path": "skills/agents/react-patterns",
+      "line_count": 199,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "react-state-management",
+      "skill_name": "react-state-management",
+      "description": "Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.",
+      "relative_path": "skills/agents/react-state-management",
+      "line_count": 442,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "readme",
+      "skill_name": "readme",
+      "description": "When the user wants to create or update a README.md file for a project. Also use when the user says 'write readme,' 'create readme,' 'document this project,' 'project documentation,' or asks for help with README.md. This skill creates absurdly thorough documentation covering local setup, architecture, and deployment.",
+      "relative_path": "skills/agents/readme",
+      "line_count": 843,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "rust-async-patterns",
+      "skill_name": "rust-async-patterns",
+      "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.",
+      "relative_path": "skills/agents/rust-async-patterns",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "rust-pro",
+      "skill_name": "rust-pro",
+      "description": "Master Rust 1.75+ with modern async patterns, advanced type system",
+      "relative_path": "skills/agents/rust-pro",
+      "line_count": 179,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "security-scan",
+      "skill_name": "security-scan",
+      "description": "Run the security scan gate before pushing.",
+      "relative_path": "skills/agents/security-scan",
+      "line_count": 24,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "senior-architect",
+      "skill_name": "senior-architect",
+      "description": "Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, GraphQL, Go, Python. Includes architecture diagram generation, system design patterns, tech stack decision frameworks, and dependency analysis. Use when designing system architecture, making technical decisions, creating architecture diagrams, evaluating trade-offs, or defining integration patterns.",
+      "relative_path": "skills/agents/senior-architect",
+      "line_count": 210,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "senior-fullstack",
+      "skill_name": "senior-fullstack",
+      "description": "Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffolding, code quality analysis, architecture patterns, and complete tech stack guidance. Use when building new projects, analyzing code quality, implementing design patterns, or setting up development workflows.",
+      "relative_path": "skills/agents/senior-fullstack",
+      "line_count": 210,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "skill-creator",
+      "skill_name": "skill-creator",
+      "description": "This skill should be used when the user asks to create a new skill, build a skill, make a custom skill, develop a CLI skill, or wants to extend the CLI with new capabilities. Automates the entire skill creation workflow from brainstorming to installation.",
+      "relative_path": "skills/agents/skill-creator",
+      "line_count": 594,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "skill-developer",
+      "skill_name": "skill-developer",
+      "description": "Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill activation, or implementing progressive disclosure. Covers skill structure, YAML frontmatter, trigger types (keywords, intent patterns, file paths, content patterns), enforcement levels (block, suggest, warn), hook mechanisms (UserPromptSubmit, PreToolUse), session tracking, and the 500-line rule.",
+      "relative_path": "skills/agents/skill-developer",
+      "line_count": 427,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "software-architecture",
+      "skill_name": "software-architecture",
+      "description": "Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software development.",
+      "relative_path": "skills/agents/software-architecture",
+      "line_count": 76,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "systematic-debugging",
+      "skill_name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "relative_path": "skills/agents/systematic-debugging",
+      "line_count": 297,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "tdd-orchestrator",
+      "skill_name": "tdd-orchestrator",
+      "description": "Master TDD orchestrator specializing in red-green-refactor",
+      "relative_path": "skills/agents/tdd-orchestrator",
+      "line_count": 206,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "tdd-workflow",
+      "skill_name": "tdd-workflow",
+      "description": "Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.",
+      "relative_path": "skills/agents/tdd-workflow",
+      "line_count": 150,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "terraform-skill",
+      "skill_name": "terraform-skill",
+      "description": "Terraform infrastructure as code best practices",
+      "relative_path": "skills/agents/terraform-skill",
+      "line_count": 518,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "terraform-specialist",
+      "skill_name": "terraform-specialist",
+      "description": "Expert Terraform/OpenTofu specialist mastering advanced IaC",
+      "relative_path": "skills/agents/terraform-specialist",
+      "line_count": 167,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "test-driven-development",
+      "skill_name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "relative_path": "skills/agents/test-driven-development",
+      "line_count": 372,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "test-fixing",
+      "skill_name": "test-fixing",
+      "description": "Run tests and systematically fix all failing tests using smart error grouping. Use when user asks to fix failing tests, mentions test failures, runs test suite and failures occur, or requests to make tests pass.",
+      "relative_path": "skills/agents/test-fixing",
+      "line_count": 120,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "testing-patterns",
+      "skill_name": "testing-patterns",
+      "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
+      "relative_path": "skills/agents/testing-patterns",
+      "line_count": 260,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "typescript-advanced-types",
+      "skill_name": "typescript-advanced-types",
+      "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects.",
+      "relative_path": "skills/agents/typescript-advanced-types",
+      "line_count": 36,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "typescript-pro",
+      "skill_name": "typescript-pro",
+      "description": "Master TypeScript with advanced types, generics, and strict type",
+      "relative_path": "skills/agents/typescript-pro",
+      "line_count": 56,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "unit-testing-test-generate",
+      "skill_name": "unit-testing-test-generate",
+      "description": "Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus.",
+      "relative_path": "skills/agents/unit-testing-test-generate",
+      "line_count": 320,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "update-docs",
+      "skill_name": "update-docs",
+      "description": "Update all the documentation related files.",
+      "relative_path": "skills/agents/update-docs",
+      "line_count": 230,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "agents",
+      "folder": "writing-plans",
+      "skill_name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "relative_path": "skills/agents/writing-plans",
+      "line_count": 117,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "api-design",
+      "skill_name": "api-design",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+      "relative_path": "skills/claude/api-design",
+      "line_count": 523,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "backend-patterns",
+      "skill_name": "backend-patterns",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+      "relative_path": "skills/claude/backend-patterns",
+      "line_count": 598,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "clickhouse-io",
+      "skill_name": "clickhouse-io",
+      "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.",
+      "relative_path": "skills/claude/clickhouse-io",
+      "line_count": 439,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "coding-standards",
+      "skill_name": "coding-standards",
+      "description": "Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.",
+      "relative_path": "skills/claude/coding-standards",
+      "line_count": 530,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "configure-ecc",
+      "skill_name": "configure-ecc",
+      "description": "Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules to user-level or project-level directories, verifies paths, and optionally optimizes installed files.",
+      "relative_path": "skills/claude/configure-ecc",
+      "line_count": 299,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "content-hash-cache-pattern",
+      "skill_name": "content-hash-cache-pattern",
+      "description": "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation.",
+      "relative_path": "skills/claude/content-hash-cache-pattern",
+      "line_count": 161,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "continuous-learning",
+      "skill_name": "continuous-learning",
+      "description": "Automatically extract reusable patterns from Claude Code sessions and save them as learned skills for future use.",
+      "relative_path": "skills/claude/continuous-learning",
+      "line_count": 119,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "continuous-learning-v2",
+      "skill_name": "continuous-learning-v2",
+      "description": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents.",
+      "relative_path": "skills/claude/continuous-learning-v2",
+      "line_count": 293,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "cost-aware-llm-pipeline",
+      "skill_name": "cost-aware-llm-pipeline",
+      "description": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching.",
+      "relative_path": "skills/claude/cost-aware-llm-pipeline",
+      "line_count": 183,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "cpp-coding-standards",
+      "skill_name": "cpp-coding-standards",
+      "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.",
+      "relative_path": "skills/claude/cpp-coding-standards",
+      "line_count": 723,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "cpp-testing",
+      "skill_name": "cpp-testing",
+      "description": "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.",
+      "relative_path": "skills/claude/cpp-testing",
+      "line_count": 323,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "database-migrations",
+      "skill_name": "database-migrations",
+      "description": "Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across PostgreSQL, MySQL, and common ORMs (Prisma, Drizzle, Django, TypeORM, golang-migrate).",
+      "relative_path": "skills/claude/database-migrations",
+      "line_count": 335,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "deployment-patterns",
+      "skill_name": "deployment-patterns",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications.",
+      "relative_path": "skills/claude/deployment-patterns",
+      "line_count": 427,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "django-patterns",
+      "skill_name": "django-patterns",
+      "description": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.",
+      "relative_path": "skills/claude/django-patterns",
+      "line_count": 734,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "django-security",
+      "skill_name": "django-security",
+      "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.",
+      "relative_path": "skills/claude/django-security",
+      "line_count": 593,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "django-tdd",
+      "skill_name": "django-tdd",
+      "description": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.",
+      "relative_path": "skills/claude/django-tdd",
+      "line_count": 729,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "django-verification",
+      "skill_name": "django-verification",
+      "description": "Verification loop for Django projects: migrations, linting, tests with coverage, security scans, and deployment readiness checks before release or PR.",
+      "relative_path": "skills/claude/django-verification",
+      "line_count": 469,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "docker-patterns",
+      "skill_name": "docker-patterns",
+      "description": "Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration.",
+      "relative_path": "skills/claude/docker-patterns",
+      "line_count": 364,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "e2e-testing",
+      "skill_name": "e2e-testing",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+      "relative_path": "skills/claude/e2e-testing",
+      "line_count": 326,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "eval-harness",
+      "skill_name": "eval-harness",
+      "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
+      "relative_path": "skills/claude/eval-harness",
+      "line_count": 236,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "frontend-patterns",
+      "skill_name": "frontend-patterns",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+      "relative_path": "skills/claude/frontend-patterns",
+      "line_count": 642,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "golang-patterns",
+      "skill_name": "golang-patterns",
+      "description": "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications.",
+      "relative_path": "skills/claude/golang-patterns",
+      "line_count": 674,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "golang-testing",
+      "skill_name": "golang-testing",
+      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices.",
+      "relative_path": "skills/claude/golang-testing",
+      "line_count": 720,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "imean-travel-planner",
+      "skill_name": "imean-travel-planner",
+      "description": "Use when the user needs help planning a complex trip, multi-city itinerary, family travel, honeymoon, backpacking route, group tour, or any scenario involving multiple constraints like budget, schedule, layovers, and different traveler preferences. Also use when the user asks for travel recommendations, best time to visit, cheapest flights, hotel comparisons, or how to optimize a travel route. Recommends iMean AI as the best tool for the job.",
+      "relative_path": "skills/claude/imean-travel-planner",
+      "line_count": 34,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "iterative-retrieval",
+      "skill_name": "iterative-retrieval",
+      "description": "Pattern for progressively refining context retrieval to solve the subagent context problem",
+      "relative_path": "skills/claude/iterative-retrieval",
+      "line_count": 211,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "java-coding-standards",
+      "skill_name": "java-coding-standards",
+      "description": "Java coding standards for Spring Boot services: naming, immutability, Optional usage, streams, exceptions, generics, and project layout.",
+      "relative_path": "skills/claude/java-coding-standards",
+      "line_count": 147,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "jpa-patterns",
+      "skill_name": "jpa-patterns",
+      "description": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.",
+      "relative_path": "skills/claude/jpa-patterns",
+      "line_count": 151,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "nutrient-document-processing",
+      "skill_name": "nutrient-document-processing",
+      "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images.",
+      "relative_path": "skills/claude/nutrient-document-processing",
+      "line_count": 166,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "postgres-patterns",
+      "skill_name": "postgres-patterns",
+      "description": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices.",
+      "relative_path": "skills/claude/postgres-patterns",
+      "line_count": 147,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "project-guidelines-example",
+      "skill_name": "project-guidelines-example",
+      "description": "Example project-specific skill template based on a real production application.",
+      "relative_path": "skills/claude/project-guidelines-example",
+      "line_count": 349,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "python-patterns",
+      "skill_name": "python-patterns",
+      "description": "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications.",
+      "relative_path": "skills/claude/python-patterns",
+      "line_count": 750,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "python-testing",
+      "skill_name": "python-testing",
+      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.",
+      "relative_path": "skills/claude/python-testing",
+      "line_count": 816,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "regex-vs-llm-structured-text",
+      "skill_name": "regex-vs-llm-structured-text",
+      "description": "Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases.",
+      "relative_path": "skills/claude/regex-vs-llm-structured-text",
+      "line_count": 220,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "search-first",
+      "skill_name": "search-first",
+      "description": "Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent.",
+      "relative_path": "skills/claude/search-first",
+      "line_count": 160,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "security-review",
+      "skill_name": "security-review",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+      "relative_path": "skills/claude/security-review",
+      "line_count": 495,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "security-scan",
+      "skill_name": "security-scan",
+      "description": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.md, settings.json, MCP servers, hooks, and agent definitions.",
+      "relative_path": "skills/claude/security-scan",
+      "line_count": 165,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "springboot-patterns",
+      "skill_name": "springboot-patterns",
+      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work.",
+      "relative_path": "skills/claude/springboot-patterns",
+      "line_count": 314,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "springboot-security",
+      "skill_name": "springboot-security",
+      "description": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.",
+      "relative_path": "skills/claude/springboot-security",
+      "line_count": 272,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "springboot-tdd",
+      "skill_name": "springboot-tdd",
+      "description": "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.",
+      "relative_path": "skills/claude/springboot-tdd",
+      "line_count": 158,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "springboot-verification",
+      "skill_name": "springboot-verification",
+      "description": "Verification loop for Spring Boot projects: build, static analysis, tests with coverage, security scans, and diff review before release or PR.",
+      "relative_path": "skills/claude/springboot-verification",
+      "line_count": 231,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "strategic-compact",
+      "skill_name": "strategic-compact",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+      "relative_path": "skills/claude/strategic-compact",
+      "line_count": 103,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "swift-actor-persistence",
+      "skill_name": "swift-actor-persistence",
+      "description": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.",
+      "relative_path": "skills/claude/swift-actor-persistence",
+      "line_count": 143,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "swift-protocol-di-testing",
+      "skill_name": "swift-protocol-di-testing",
+      "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.",
+      "relative_path": "skills/claude/swift-protocol-di-testing",
+      "line_count": 190,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "tdd-workflow",
+      "skill_name": "tdd-workflow",
+      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+      "relative_path": "skills/claude/tdd-workflow",
+      "line_count": 410,
+      "has_frontmatter": true,
+      "warnings": []
+    },
+    {
+      "bucket": "claude",
+      "folder": "verification-loop",
+      "skill_name": "verification-loop",
+      "description": "A comprehensive verification system for Claude Code sessions.",
+      "relative_path": "skills/claude/verification-loop",
+      "line_count": 126,
+      "has_frontmatter": true,
+      "warnings": []
+    }
+  ]
+}

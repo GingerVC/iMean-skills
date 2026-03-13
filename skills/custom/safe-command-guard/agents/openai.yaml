@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Command Guard"
+  short_description: "Block dangerous system commands and enforce safety constraints"
+  default_prompt: "Use $safe-command-guard to check this command before executing."
